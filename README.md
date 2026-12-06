@@ -1,2 +1,12 @@
-# vepar-hisab
-Vepar Hisab - Gujarati accounting and inventory PWA (Google Sheets + Apps Script)
+# વેપાર હિસાબ
+
+ખરીદી, વેચાણ, સ્ટોક, પેમેન્ટ, ખર્ચ અને સંપૂર્ણ હિસાબ (ડબલ-એન્ટ્રી) માટેની ગુજરાતી વેબ એપ.
+મોબાઇલ અને કમ્પ્યુટર પર એપ તરીકે ઇન્સ્ટોલ થાય છે (PWA).
+
+- ડેટા: Google Sheets (તમારા Google ખાતામાં)
+- સર્વર: Google Apps Script (`backend/Code.gs`)
+- સ્ક્રીન: આ રિપોઝિટરી, GitHub Pages પરથી
+
+GST સ્થિતિ: વ્યવસાય GST માં નોંધાયેલ નથી – બિલ ફક્ત કોમર્શિયલ ઇન્વોઇસ તરીકે બને છે.
+
+સર્વરનું સરનામું `config.js` માં છે. તેમાં કોઈ પાસવર્ડ કે ડેટા નથી – લૉગિન PIN થી થાય છે.
